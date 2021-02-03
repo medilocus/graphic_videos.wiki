@@ -73,8 +73,20 @@
 #### Params
 
 * `verts`: List of verts of polygon in the form ((x1, y1), (x2, y2), (x3, y3), ...).
+  * Type: `Tuple[Tuple[int]]`
+  * No Default
 * `border`: Border of polygon (pixels).
+  * Type: `int`
+  * No Default
 * `color`: Color (rgba, 0 to 255) of polygon. The ALPHA will be set to 255 if no alpha is given.
+  * Type: `Tuple[int]`
+  * No Default
 * `border_color`: Color of polygon border.
+  * Type: `Tuple[int]`
+  * No Default
 * `offset`: Offset all the verts by this value in the form (x, y).
+  * Type: `Tuple[int]`
+  * No Default
 * `antialias`: Whether to perform simple antialiasing when rendering.
+  * Type: `Tuple[int]`
+  * Default: `True`
