@@ -38,9 +38,9 @@
 
 #### Params
 
-`verts`: List of verts of polygon in the form ((x1, y1), (x2, y2), (x3, y3), ...).
-`border`: Border of polygon (pixels).
-`color`: Color (rgba, 0 to 255) of polygon. The ALPHA will be set to 255 if no alpha is given.
-`border_color`: Color of polygon border.
-`offset`: Offset all the verts by this value in the form (x, y).
-`antialias`: Whether to perform simple antialiasing when rendering.
+* `verts`: List of verts of polygon in the form ((x1, y1), (x2, y2), (x3, y3), ...).
+* `border`: Border of polygon (pixels).
+* `color`: Color (rgba, 0 to 255) of polygon. The ALPHA will be set to 255 if no alpha is given.
+* `border_color`: Color of polygon border.
+* `offset`: Offset all the verts by this value in the form (x, y).
+* `antialias`: Whether to perform simple antialiasing when rendering.
