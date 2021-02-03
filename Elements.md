@@ -1,1 +1,14 @@
-Test
+# Elements
+
+## Simple Elements
+
+### Rect
+
+#### Params
+
+* `loc`: Top left corner location (pixels) of rectangle.
+* `size`: Size (x, y) pixels of rectangle.
+* `border`: Border width (pixels) of rectangle. Set to 0 to disable border.
+* `color`: Color (rgba, 0 to 255) of rectangle. The ALPHA will be set to 255 if no alpha is given.
+* `border_color`: Border color of rectangle.
+* `antialias`: Whether to perform simple antialiasing when rendering.
