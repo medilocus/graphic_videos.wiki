@@ -12,3 +12,14 @@
 * `color`: Color (rgba, 0 to 255) of rectangle. The ALPHA will be set to 255 if no alpha is given.
 * `border_color`: Border color of rectangle.
 * `antialias`: Whether to perform simple antialiasing when rendering.
+
+### Circle
+
+#### Params
+
+* `loc`: Center location (pixels) of circle.
+* `size`: Radius of circle (pixels).
+* `border`: Border of circle (pixels).
+* `color`: Color (rgba, 0 to 255) of circle. The ALPHA will be set to 255 if no alpha is given.
+* `border_color`: Color of circle border.
+* `antialias`: Whether to perform simple antialiasing when rendering.
