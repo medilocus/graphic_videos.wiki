@@ -32,7 +32,7 @@
 * `loc2`: Location (x, y) of the second point.
 * `thickness`: Thickness (pixels) of line.
 * `color`: Color (RGB) of line.
-* `antialias`: Whether to perform simple antialiasing when * rendering.
+* `antialias`: Whether to perform simple antialiasing when rendering.
 
 ### Polygon
 
