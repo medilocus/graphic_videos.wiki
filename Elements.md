@@ -23,3 +23,13 @@
 * `color`: Color (rgba, 0 to 255) of circle. The ALPHA will be set to 255 if no alpha is given.
 * `border_color`: Color of circle border.
 * `antialias`: Whether to perform simple antialiasing when rendering.
+
+### Line
+
+#### Params
+
+* `loc1`: Location (x, y) of the first point.
+* `loc2`: Location (x, y) of the second point.
+* `thickness`: Thickness (pixels) of line.
+* `color`: Color (RGB) of line.
+* `antialias`: Whether to perform simple antialiasing when * rendering.
