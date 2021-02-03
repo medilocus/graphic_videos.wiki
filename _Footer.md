@@ -1,1 +1,3 @@
-[Home](https://github.com/medilocus/graphic_videos/)
+[Home][home]
+
+[home]: https://github.com/medilocus/graphic_videos/
