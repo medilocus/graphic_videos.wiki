@@ -18,11 +18,23 @@
 #### Params
 
 * `loc`: Center location (pixels) of circle.
+  * Type: `Tuple[int]`
+  * No Default
 * `size`: Radius of circle (pixels).
+  * Type: `Tuple[int]`
+  * No Default
 * `border`: Border of circle (pixels).
+  * Type: `int`
+  * No Default
 * `color`: Color (rgba, 0 to 255) of circle. The ALPHA will be set to 255 if no alpha is given.
+  * Type: `Tuple[int]`
+  * No Default
 * `border_color`: Color of circle border.
+  * Type: `Tuple[int]`
+  * No Default
 * `antialias`: Whether to perform simple antialiasing when rendering.
+  * Type: `bool`
+  * Default: `True`
 
 ### Line
 
