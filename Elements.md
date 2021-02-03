@@ -29,10 +29,20 @@
 #### Params
 
 * `loc1`: Location (x, y) of the first point.
+  * Type: `Tuple[int]`
+  * No Default
 * `loc2`: Location (x, y) of the second point.
+  * Type: `Tuple[int]`
+  * No Default
 * `thickness`: Thickness (pixels) of line.
-* `color`: Color (RGB) of line.
+  * Type: `int`
+  * No Default
+* `color`: Color (rgba, 0 to 255) of line. The ALPHA will be set to 255 if no alpha is given.
+  * Type: `Tuple[int]`
+  * No Default
 * `antialias`: Whether to perform simple antialiasing when rendering.
+  * Type: `bool`
+  * Default: `True`
 
 ### Polygon
 
